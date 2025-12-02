@@ -1,0 +1,17 @@
+{
+  "folders": [
+    {
+      "name": "REVERSE-proxy",
+      "type": "proxy",
+      "path": "c:\\Workspace Setup\\REVERSE-proxy"
+    },
+    {
+      "name": "OAS-proxy",
+      "type": "proxy",
+      "path": "c:\\Workspace Setup\\OAS-proxy"
+    }
+  ],
+  "settings": {
+    "cloudcode.workspace.type": "apigee"
+  }
+}
